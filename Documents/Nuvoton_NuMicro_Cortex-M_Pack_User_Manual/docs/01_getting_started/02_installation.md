@@ -23,6 +23,8 @@ section for the list actually installed on your machine.
 | **Arm CMSIS Solution** | Builds `*.csolution.yml` projects and provides the **CMSIS** view (Manage Solution, Build, Run). |
 | **Arm Debugger** | Generates the `CMSIS_DAP@pyOCD` debug configuration used to launch/attach a debug session. |
 | **Arm CMSIS Debugger** | The `gdbtarget` debug adapter the CMSIS debug configurations run on. |
+| **Arm Device Manager** | Provides the **Device Manager** view, which lists the connected debug probes and boards. |
+| **Arm Tools Environment Manager** | Downloads and activates the tools listed in `vcpkg-configuration.json`, such as CMSIS-Toolbox and the compiler. |
 | **Debugger for probe-rs** | Flashes the built application (the **Load application** / **Probe-rs Load** task). |
 | **Nuvoton NuMicro Development Tools** | Pins the extensions above to fixed versions and adds the probe-rs/pyOCD tasks, CONFIG word dialog, device selection and the other features described in this guide. |
 | **Nuvoton NuCodeGen** | AI agents in Copilot Chat that generate NuMicro BSP driver code. For details, see the [Nuvoton NuCodeGen page](https://marketplace.visualstudio.com/items?itemName=Nuvoton.nuvoton-nucodegen). |
@@ -36,3 +38,17 @@ section for the list actually installed on your machine.
 > **Note:** **Nuvoton NuMicro Development Tools** keeps some of these extensions at fixed versions. For the pinned extension
 > versions and the required CMSIS-Toolbox version, see the
 > [Nuvoton NuMicro Development Tools page on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Nuvoton.nuvoton-extension-version-manager).
+
+### Connecting the Probe
+
+1. Connect a Nu-Link2 or Nu-Link3 debug probe to the PC and the target board.
+2. Open the **Device Manager** view from the Activity Bar and check that the connected probe (for example,
+   **Nu-Link2 CMSIS-DAP**) is listed under **DEVICES**.
+
+   <p>
+       <img src="../../media/Device_Manager.png" alt="Device_Manager" width="377">
+   </p>
+
+> **Note:** Only one program can use the Nu-Link probe at a time. Close the NuMicro ICP Programming Tool, Keil µVision
+> or IAR debug sessions and other debuggers before flashing, debugging or using the CONFIG dialog. A second
+> VS Code window can also take over the probe.
