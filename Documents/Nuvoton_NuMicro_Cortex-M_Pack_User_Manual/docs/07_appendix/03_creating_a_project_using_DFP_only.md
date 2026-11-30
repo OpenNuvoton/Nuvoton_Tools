@@ -57,7 +57,7 @@ device is not in the **Target Device** list, install its DFP with `cpackget` fro
    The pack is installed in `%LOCALAPPDATA%\Arm\Packs\Nuvoton\<DFP>\<version>`.
 
    <p>
-       <img src="../../media/install_pack.PNG" alt="install_pack.png" width="670">
+       <img src="../../media/install_pack.png" alt="install_pack.png" width="670">
    </p>
 
 > **Note:** If `cpackget` is not recognized, the CMSIS-Toolbox environment is not active in the terminal. Run the
@@ -182,5 +182,5 @@ The application is loaded to the target and the debug session stops at `main`. Y
 your application.
 
 <p>
-    <img src="../../media/load_and_debug.PNG" alt="load_and_debug.png" width="810">
+    <img src="../../media/load_and_debug.png" alt="load_and_debug.png" width="810">
 </p>
