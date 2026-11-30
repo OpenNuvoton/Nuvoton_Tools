@@ -11,7 +11,6 @@
 - [1.1 Before You Start](docs/01_getting_started/01_before_you_start.md)
 - [1.2 Installation](docs/01_getting_started/02_installation.md)
 - [1.3 Opening a Project](docs/01_getting_started/03_opening_a_project.md)
-- [1.4 Creating an Empty Solution](docs/01_getting_started/04_creating_an_empty_solution.md)
 
 ### [Chapter 2: Project Setup](docs/02_project_setup/00_index.md)
 
@@ -49,3 +48,4 @@
 
 - [7.1 Command Reference](docs/07_appendix/01_commands.md)
 - [7.2 Zephyr Projects](docs/07_appendix/02_zephyr.md)
+- [7.3 Creating an Empty Solution Using DFP Only](docs/07_appendix/03_creating_a_project_using_DFP_only.md)

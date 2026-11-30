@@ -12,13 +12,16 @@
 3. Wait until VS Code finishes starting. The extension prepares `.vscode/tasks.json` and `.vscode/launch.json`
    for flashing and debugging automatically.
 
-After this, the following items are available:
+4. Click **CMSIS** in the Activity Bar to open the **CMSIS** view. The view shows the opened solution:
 
-| Where | Name | Use |
-|---|---|---|
-| **Terminal > Run Task...** | **Probe-rs Load** | Flash the application |
-| **Run and Debug** view | **CMSIS_DAP@pyOCD (launch)** | Start debugging from reset, stop at `main` |
-| **Run and Debug** view | **CMSIS_DAP@pyOCD (attach)** | Attach to the running program without reset |
+   - **Device**: the target device of the project, for example `Nuvoton::M467HJHAE`.
+   - **Project context**: the project name, build type and compiler, for example `Template.debug+ARMCLANG`.
+     Expand it to see the source groups and files of the project, such as `main.c` under **User**.
+   - **Toolbar**: the buttons at the top of the view build, load and debug the application.
 
-> **Note:** Do not rename these tasks or debug configurations.
+   Double-click a file to open it in the editor.
+
+   <p>
+       <img src="../../media/bsp_vscode_project.png" alt="bsp_vscode_project.png" width="999">
+   </p>
 
