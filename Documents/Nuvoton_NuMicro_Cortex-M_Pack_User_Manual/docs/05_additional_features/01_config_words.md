@@ -4,15 +4,20 @@ This section describes how to read and program the User Configuration (CONFIG) w
 
 ### Configure CONFIG Words Dialog
 
+Use the **Configure CONFIG Words** dialog to inspect and update the chip's User Configuration registers directly in
+Visual Studio Code.
+
 #### Open the Dialog
+
+Follow the steps below to open the dialog:
 
 1. Connect the Nu-Link2 or Nu-Link3 probe and power the board.
 2. Stop any debug session and close the NuMicro ICP Programming Tool.
 3. Press **Ctrl+Shift+P** and run **Nuvoton: Configure CONFIG Words**.
 
-<p>
-    <img src="../../media/config_words_dialog.png" alt="config_words_dialog.png" width="1412">
-</p>
+   <p>
+       <img src="../../media/config_words_dialog.png" alt="config_words_dialog.png" width="1412">
+   </p>
 
 | Area | Description |
 |---|---|
@@ -29,6 +34,8 @@ on. Reading does not change the chip.
 
 #### Program CONFIG
 
+Follow the steps below to write updated CONFIG values to the device:
+
 1. Set the options in **Configuration Options** and check **UI CONFIG values**.
 2. Click **Program CONFIG values to device**.
 3. Check the values and warnings in the confirmation dialog, then click **Program**.
@@ -37,6 +44,9 @@ on. Reading does not change the chip.
 > **Note:** Check **High-Risk Settings** before programming.
 
 ### High-Risk Settings
+
+Review the following settings carefully before programming CONFIG words, as they restrict debug and flash access to the
+chip:
 
 | Setting | Result |
 |---|---|

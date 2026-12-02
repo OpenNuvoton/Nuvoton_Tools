@@ -9,6 +9,8 @@ the device, follow the steps in **Change the Device**.
 
 ### Change the Device
 
+Use the Command Palette to switch the target device of the current project:
+
 1. Press **Ctrl+Shift+P** and run **Nuvoton: Select Device Model**.
 2. Pick the part number from the list.
 

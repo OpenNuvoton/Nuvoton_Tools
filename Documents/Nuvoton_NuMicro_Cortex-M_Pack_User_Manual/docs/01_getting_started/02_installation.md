@@ -1,5 +1,8 @@
 ## Installation
 
+Follow the steps below to install the **Nuvoton NuMicro Cortex-M Pack** and its companion extensions in Visual Studio
+Code.
+
 1. Open the Extensions view (**Ctrl+Shift+X**).
 2. Search for [**Nuvoton NuMicro Cortex-M Pack**](https://marketplace.visualstudio.com/items?itemName=Nuvoton.nuvoton-numicro-cortex-m-pack)
    and click **Install**.
@@ -40,6 +43,8 @@ section for the list actually installed on your machine.
 > [Nuvoton NuMicro Development Tools page on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Nuvoton.nuvoton-extension-version-manager).
 
 ### Connecting the Probe
+
+After installing the extensions, connect your debug probe and verify that Visual Studio Code recognizes it.
 
 1. Connect a Nu-Link2 or Nu-Link3 debug probe to the PC and the target board.
 2. Click **Device Manager** in the Activity Bar and check whether the probe appears under **DEVICES**.

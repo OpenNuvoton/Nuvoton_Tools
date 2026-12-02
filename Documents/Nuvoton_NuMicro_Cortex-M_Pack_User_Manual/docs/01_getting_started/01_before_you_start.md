@@ -1,8 +1,11 @@
 ## Before You Start
 
-Before installing the NuMicro Cortex-M Pack and connecting your debug probe, check the hardware and software prerequisites listed below to meet the minimum specifications below.
+Before installing the **Nuvoton NuMicro Cortex-M Pack** and connecting your debug probe, make sure your hardware and
+software meet the minimum requirements listed below.
 
 ### Requirements
+
+The following software, driver, and debug probe firmware versions are required:
 
 | Item | Version |
 |---|---|

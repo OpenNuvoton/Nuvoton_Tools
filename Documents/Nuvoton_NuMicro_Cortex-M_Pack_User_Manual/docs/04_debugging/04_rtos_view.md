@@ -4,7 +4,7 @@ The **RTOS** view shows the status of each FreeRTOS task while debugging. The pr
 symbols that the debugger reads.
 
 If you are using an RTOS sample project from the Nuvoton BSP, such as `SampleCode\FreeRTOS\Blinky`, follow the
-steps below to configure the RTOS view. Otherwise, you can skip this chapter.
+steps below to configure the RTOS view. Otherwise, you can skip this section.
 
 ### 1. Keep the FreeRTOS Sections in the Linker Script
 
@@ -51,6 +51,9 @@ To show run-time statistics as well, also set the following and implement the tw
 Leave `configGENERATE_RUN_TIME_STATS` at `0` if run-time statistics are not needed.
 
 ### 3. Add `uxTopUsedPriority` to `main`
+
+Declare and initialize `uxTopUsedPriority` in `main` so that the compiler keeps the priority symbol read by the
+debugger:
 
 ```c
 static volatile int uxTopUsedPriority;

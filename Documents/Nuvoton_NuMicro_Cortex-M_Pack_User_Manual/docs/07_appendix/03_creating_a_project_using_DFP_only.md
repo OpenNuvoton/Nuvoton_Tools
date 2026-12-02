@@ -1,10 +1,12 @@
 ## Creating an Empty Solution Using DFP Only
 
-If you do not want to install the full Nuvoton NuMicro Cortex-M Pack, follow this guide to set up a blank
-`.csolution` project using only the Device Family Pack (DFP). This is useful if you prefer a minimal setup or do
-not need the bundled NuMicro BSP sample projects.
+If you do not want to install the full **Nuvoton NuMicro Cortex-M Pack**, follow this guide to set up a blank CMSIS
+solution (`*.csolution.yml`) using only the Arm extensions and the Nuvoton Device Family Pack (DFP). This is useful if
+you prefer a minimal setup or are starting from scratch rather than opening a NuMicro BSP sample project.
 
 ### Step 1: Install the Arm Extensions
+
+Install the core Arm CMSIS extensions required to create, build, and debug a CMSIS solution:
 
 1. Open the Extensions view (**Ctrl+Shift+X**).
 2. Search for and install the following extensions:
@@ -17,10 +19,28 @@ not need the bundled NuMicro BSP sample projects.
        <img src="../../media/install_arm_extension.png" alt="install_arm_extension.png" width="375">
    </p>
 
-### Step 2: Install the Nuvoton Device Pack (DFP)
+### Step 2: Create the Solution
 
-**Create a New Solution** lists only the devices whose Device Family Pack (DFP) is installed. If the NuMicro
-device is not in the **Target Device** list, install its DFP with `cpackget` from CMSIS-Toolbox first.
+Create a new blank CMSIS solution targeting your NuMicro microcontroller:
+
+1. Click **CMSIS** in the Activity Bar, then click **Create a New Solution**.
+2. In **Target Device**, select the NuMicro device, for example `M3334KIGAE`.
+3. In **Templates, Reference Applications, and Examples**, select **Blank solution**.
+4. Click **Browse** and select the **Solution Base Folder**.
+5. Keep **Initialize Arm Tools Environment** selected and click **Create**.
+
+   <p>
+       <img src="../../media/create_solution.png" alt="create_solution.png" width="1018">
+   </p>
+
+> **Note:** When the new solution opens, **Arm Tools Environment Manager** downloads and activates CMSIS-Toolbox
+> automatically. If your NuMicro device does not appear in **Target Device** (for example, when using an unpublished
+> `.pack` file), install its DFP as described in **Step 3** and then create the solution.
+
+### Step 3: Install the Nuvoton Device Pack (DFP)
+
+After the solution opens and the Arm Tools environment is active, verify that the Nuvoton Device Family Pack (DFP) for
+your device is installed, or install it manually with `cpackget` from CMSIS-Toolbox if needed:
 
 1. Select **Terminal > New Terminal** in VS Code.
 2. Update the pack index, then find the DFP name of the device series:
@@ -60,20 +80,9 @@ device is not in the **Target Device** list, install its DFP with `cpackget` fro
        <img src="../../media/install_pack.png" alt="install_pack.png" width="670">
    </p>
 
-> **Note:** If `cpackget` is not recognized, the CMSIS-Toolbox environment is not active in the terminal. Run the
-> command from the `bin` folder of the installed CMSIS-Toolbox, or add that folder to `PATH`.
-
-### Step 3: Create the Solution
-
-1. Click **CMSIS** in the Activity Bar, then click **Create a New Solution**.
-2. In **Target Device**, select the NuMicro device, for example `M3334KIGAE`.
-3. In **Templates, Reference Applications, and Examples**, select **Blank solution**.
-4. Click **Browse** and select the **Solution Base Folder**.
-5. Click **Create**.
-
-   <p>
-       <img src="../../media/create_solution.png" alt="create_solution.png" width="1018">
-   </p>
+> **Note:** If `cpackget` is not recognized, the CMSIS-Toolbox environment is not active in the terminal yet. Wait for
+> **Arm Tools** to finish activating and open a new terminal, or run the command from the `bin` folder of an installed
+> CMSIS-Toolbox.
 
 ### Step 4: Modify the Solution Settings
 
@@ -104,6 +113,8 @@ and make the following changes:
    </p>
 
 ### Step 5: Add Software Components
+
+Select the startup and peripheral driver components from the Nuvoton DFP for your project:
 
 1. Click **CMSIS** in the Activity Bar.
 2. Hover over the project and click **Manage software components**.
@@ -161,6 +172,8 @@ In the **CMSIS** view, click **Build application** to build the project.
 </p>
 
 ### Step 8: Add the Debug Probe
+
+Register your Nu-Link probe in **Device Manager** so the CMSIS debugger can connect to the target:
 
 1. Connect a Nu-Link2 or Nu-Link3 debug probe to the PC and the target board.
 2. Click **Device Manager** in the Activity Bar, then click **Add Device**.

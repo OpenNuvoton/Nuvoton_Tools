@@ -1,5 +1,7 @@
 ## Probe Connection
 
+This section covers issues when VS Code cannot detect or open the debug probe.
+
 ### No CMSIS-DAP Probe Found / Waiting for a Debug Probe
 
 This also covers the message "The selected USB device could not be opened".

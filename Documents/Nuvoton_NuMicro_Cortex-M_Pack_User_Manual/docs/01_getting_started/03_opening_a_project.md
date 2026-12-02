@@ -1,5 +1,8 @@
 ## Opening a Project
 
+NuMicro Board Support Packages (BSPs) include ready-to-use VS Code sample projects. Follow the steps below to open a
+sample project and inspect it in the **CMSIS** view.
+
 1. Download a NuMicro BSP from [OpenNuvoton on GitHub](https://github.com/OpenNuvoton), for example
    [M55M1BSP](https://github.com/OpenNuvoton/M55M1BSP).
 2. Use **File > Open Folder...** and select the `VSCode` folder of a sample project, for example

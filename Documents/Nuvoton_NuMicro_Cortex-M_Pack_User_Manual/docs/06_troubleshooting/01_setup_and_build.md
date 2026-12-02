@@ -1,6 +1,10 @@
 ## Setup and Build
 
+This section covers issues with missing workspace configurations and build tools.
+
 ### Probe-rs Load or Debug Configurations Are Missing
+
+If the **Probe-rs Load** task or `CMSIS_DAP@pyOCD` debug configurations do not appear, check the following:
 
 - Make sure the project folder contains `.vscode/launch.json`, `.vscode/tasks.json` and a `*.csolution.yml` for a
   Nuvoton device.

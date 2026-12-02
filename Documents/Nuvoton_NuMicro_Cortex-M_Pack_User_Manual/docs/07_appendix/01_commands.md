@@ -1,6 +1,6 @@
 ## Command Reference
 
-Press **Ctrl+Shift+P** and type **Nuvoton:**.
+Press **Ctrl+Shift+P** and type **Nuvoton:** in the Command Palette to access the extension commands listed below.
 
 | Command | Use |
 |---|---|
