@@ -1,5 +1,8 @@
 ## Debug Options
 
+Modify `launch.json` only if you need to adjust one or more of the options below. If you do not need to change
+these settings, you can skip the following steps.
+
 Add or edit `pyocdOptions` in the **CMSIS_DAP@pyOCD (launch)** configuration in `.vscode/launch.json`:
 
 ```jsonc

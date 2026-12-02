@@ -42,12 +42,24 @@ section for the list actually installed on your machine.
 ### Connecting the Probe
 
 1. Connect a Nu-Link2 or Nu-Link3 debug probe to the PC and the target board.
-2. Open the **Device Manager** view from the Activity Bar and check that the connected probe (for example,
-   **Nu-Link2 CMSIS-DAP**) is listed under **DEVICES**.
+2. Click **Device Manager** in the Activity Bar and check whether the probe appears under **DEVICES**.
 
    <p>
-       <img src="../../media/Device_Manager.png" alt="Device_Manager" width="377">
+       <img src="../../media/Device_Manager.png" alt="Device Manager showing the connected probe" width="377">
    </p>
+
+3. If the probe does not appear under **DEVICES**, click **Add Device**, then select the connected probe from the
+   list, for example **Nu-Link2 CMSIS-DAP**.
+
+   <p>
+       <img src="../../media/add_device.png" alt="Add Device" width="819">
+   </p>
+
+4. Confirm that the probe now appears under **DEVICES**. This indicates that VS Code recognizes it and it is
+   available for the project's flash and debug workflows.
+
+If the probe still does not appear, check that it is supported, connected, and has the required Nu-Link USB driver
+and firmware installed.
 
 > **Note:** Only one program can use the Nu-Link probe at a time. Close the NuMicro ICP Programming Tool, Keil µVision
 > or IAR debug sessions and other debuggers before flashing, debugging or using the CONFIG dialog. A second

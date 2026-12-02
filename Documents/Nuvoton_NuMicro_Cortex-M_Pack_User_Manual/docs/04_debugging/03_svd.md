@@ -3,11 +3,12 @@
 The SVD (System View Description) file describes the peripheral registers of the device. The debugger uses it
 to show the registers by name.
 
-To use the device's SVD file in a debug configuration, set:
+When you build the project, the SVD file path is automatically added to the generated project settings. You can
+view the path in the `*.cbuild-run.yml` file under `system-descriptions`:
 
-```jsonc
-"svdFile": "${command:nuvoton-debug.getSvdPath}"
-```
+<p>
+    <img src="../../media/cbuildrun_svd_path.png" alt="SVD file path in the generated cbuild-run file" width="953">
+</p>
 
 After a debug session starts, open the **Run and Debug** view and expand **Peripherals**. The peripheral
 registers are listed by name with their addresses and current values:

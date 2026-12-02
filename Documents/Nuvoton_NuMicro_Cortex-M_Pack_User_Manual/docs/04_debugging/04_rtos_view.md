@@ -3,6 +3,9 @@
 The **RTOS** view shows the status of each FreeRTOS task while debugging. The project must keep the FreeRTOS
 symbols that the debugger reads.
 
+If you are using an RTOS sample project from the Nuvoton BSP, such as `SampleCode\FreeRTOS\Blinky`, follow the
+steps below to configure the RTOS view. Otherwise, you can skip this chapter.
+
 ### 1. Keep the FreeRTOS Sections in the Linker Script
 
 In `gcc_arm.ld`, add the following to the `.data` and `.bss` sections:
@@ -12,7 +15,14 @@ KEEP(*(.freertos_tasks))
 KEEP(*(.freertos_globals))
 ```
 
+<p>
+    <img src="../../media/freertos_linker_setting.png" alt="FreeRTOS linker script section settings" width="900">
+</p>
+
 ### 2. Enable the Trace Options in `FreeRTOSConfig.h`
+
+`FreeRTOSConfig.h` is located in the project folder. For example:
+`SampleCode\FreeRTOS\Blinky\FreeRTOSConfig.h`.
 
 ```c
 #define configUSE_TRACE_FACILITY                1

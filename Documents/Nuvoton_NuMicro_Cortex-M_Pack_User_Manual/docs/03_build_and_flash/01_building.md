@@ -1,7 +1,6 @@
 ## Building
 
-Build the project with **CMSIS: Build** as usual, or click the **Build** button in the **CMSIS** view. No extra
-step is needed.
+Build the project with **CMSIS: Build** as usual, or click the **Build** button in the **CMSIS** view. 
 
 <p>
     <img src="../../media/build.png" alt="build.png" width="295">
