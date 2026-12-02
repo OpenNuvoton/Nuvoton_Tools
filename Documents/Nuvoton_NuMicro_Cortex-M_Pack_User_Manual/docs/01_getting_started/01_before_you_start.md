@@ -1,5 +1,7 @@
 ## Before You Start
 
+Before installing the NuMicro Cortex-M Pack and connecting your debug probe, check the hardware and software prerequisites listed below to meet the minimum specifications below.
+
 ### Requirements
 
 | Item | Version |
