@@ -8,7 +8,7 @@
 
 ### [Chapter 1: Getting Started](docs/01_getting_started/00_index.md)
 
-- [1.1 Before You Start](docs/01_getting_started/01_before_you_start.md)
+- [1.1 Overview and Requirements](docs/01_getting_started/01_overview_and_requirements.md)
 - [1.2 Installation](docs/01_getting_started/02_installation.md)
 - [1.3 Opening a Project](docs/01_getting_started/03_opening_a_project.md)
 
